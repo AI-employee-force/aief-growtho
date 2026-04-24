@@ -1,0 +1,20 @@
+# CODEOWNERS — aief-growtho
+#
+# Each line defines a pattern and the GitHub team(s) or users that own matching files.
+# The last matching rule takes precedence.
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default: all files require review from the owner team
+* @AI-employee-force/agent-growtho-team
+
+# Documentation
+*.md @AI-employee-force/agent-growtho-team
+docs/ @AI-employee-force/agent-growtho-team
+
+# CI/CD workflows
+.github/ @AI-employee-force/core-team
+
+# Infrastructure and configuration
+*.json @AI-employee-force/core-team
+*.yaml @AI-employee-force/core-team
+*.yml @AI-employee-force/core-team

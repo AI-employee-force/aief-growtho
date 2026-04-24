@@ -1,0 +1,31 @@
+{
+  "id": "growtho",
+  "slug": "growtho",
+  "name": "Growtho",
+  "roleTitle": "Growth Hacker",
+  "version": "0.1.0",
+  "category": "growth",
+  "status": "draft",
+  "description": "Growtho is the AI Growth Hacker agent, running rapid growth experiments, A/B tests, and viral loop optimisation.",
+  "ownerTeam": "@AI-employee-force/agent-growtho-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/growtho",
+    "cli": "aief growtho"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
